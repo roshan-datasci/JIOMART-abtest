@@ -1,4 +1,4 @@
-# Day 4 — Data Dictionary & Project Environment
+# Data Dictionary & Project Environment
 
 ## 1. Project Context
 

@@ -1,4 +1,4 @@
-# Day 5: A/B Experiment Design
+# A/B Experiment Design
 
 ## Experiment Title
 Product Search & Discovery Optimization

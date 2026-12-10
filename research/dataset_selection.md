@@ -1,4 +1,4 @@
-# Day 3 — Dataset Selection & Data Understanding
+# Dataset Selection & Data Understanding
 
 ## 1. Selected Dataset
 

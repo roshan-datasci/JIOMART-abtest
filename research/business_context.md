@@ -1,4 +1,4 @@
-# Day 2 — Business Research & Customer Problem Discovery
+# Business Research & Customer Problem Discovery
 
 ## 1. Business Overview
 
